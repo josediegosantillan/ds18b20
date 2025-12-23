@@ -1,0 +1,24 @@
+# Directorio de compilación de ESP-IDF
+build/
+
+# Archivos de configuración temporales
+sdkconfig.old
+sdkconfig.defaults.old
+
+# Configuraciones locales de VS Code
+# Nota: c_cpp_properties.json suele contener rutas absolutas del compilador
+.vscode/
+
+# Archivos temporales de Python (usados por las herramientas de IDF)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Entornos virtuales locales
+.env
+venv/
+env/
